@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 620" font-family="Arial,Helvetica,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b4f46"/></marker></defs>
+<rect width="1040" height="620" fill="#ffffff"/>
+<text x="40" y="36" font-size="22" font-weight="700" fill="#2b2320">VapeBarUSA AI Email System: idea to send-ready Klaviyo draft</text>
+<rect x="40" y="110" width="190" height="90" rx="14" fill="#eceae6" stroke="#8a8178" stroke-width="2"/><text x="135" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">1. Campaign idea</text><text x="135" y="172" text-anchor="middle" font-size="12.5" fill="#2b2320">product + price drop</text>
+<rect x="290" y="110" width="190" height="90" rx="14" fill="#fbe9d3" stroke="#c2561b" stroke-width="2"/><text x="385" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">2. Brief</text><text x="385" y="172" text-anchor="middle" font-size="12.5" fill="#2b2320">AI turns idea into brief</text>
+<rect x="540" y="110" width="190" height="90" rx="14" fill="#fbe9d3" stroke="#c2561b" stroke-width="2"/><text x="635" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">3. Copy</text><text x="635" y="172" text-anchor="middle" font-size="12.5" fill="#2b2320">subject A/B, preview, body</text>
+<rect x="790" y="110" width="190" height="90" rx="14" fill="#2b2320" stroke="#f0a35e" stroke-width="2"/><text x="885" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#f6ead8">GATE 1: Copy review</text><text x="885" y="172" text-anchor="middle" font-size="12.5" fill="#f6ead8">human approves / edits</text>
+<rect x="790" y="300" width="190" height="90" rx="14" fill="#fbe9d3" stroke="#c2561b" stroke-width="2"/><text x="885" y="338" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">4. Design</text><text x="885" y="362" text-anchor="middle" font-size="12.5" fill="#2b2320">HTML template + alt text</text>
+<rect x="540" y="300" width="190" height="90" rx="14" fill="#fbe9d3" stroke="#c2561b" stroke-width="2"/><text x="635" y="338" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">5. Segments + timing</text><text x="635" y="362" text-anchor="middle" font-size="12.5" fill="#2b2320">include / exclude rules</text>
+<rect x="290" y="300" width="190" height="90" rx="14" fill="#fbe9d3" stroke="#c2561b" stroke-width="2"/><text x="385" y="338" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">6. Auto QA</text><text x="385" y="362" text-anchor="middle" font-size="12.5" fill="#2b2320">21+, warning, claims, UTM</text>
+<rect x="40" y="300" width="190" height="90" rx="14" fill="#2b2320" stroke="#f0a35e" stroke-width="2"/><text x="135" y="338" text-anchor="middle" font-size="16" font-weight="700" fill="#f6ead8">GATE 2: Final review</text><text x="135" y="362" text-anchor="middle" font-size="12.5" fill="#f6ead8">mobile preview + test send</text>
+<rect x="40" y="490" width="190" height="90" rx="14" fill="#2b2320" stroke="#f0a35e" stroke-width="2"/><text x="135" y="528" text-anchor="middle" font-size="16" font-weight="700" fill="#f6ead8">GATE 3: Schedule</text><text x="135" y="552" text-anchor="middle" font-size="12.5" fill="#f6ead8">human sets send in Klaviyo</text>
+<rect x="290" y="490" width="190" height="90" rx="14" fill="#eceae6" stroke="#8a8178" stroke-width="2"/><text x="385" y="528" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">7. Results</text><text x="385" y="552" text-anchor="middle" font-size="12.5" fill="#2b2320">open, click, order rate</text>
+<rect x="540" y="490" width="190" height="90" rx="14" fill="#fbe9d3" stroke="#c2561b" stroke-width="2"/><text x="635" y="528" text-anchor="middle" font-size="16" font-weight="700" fill="#2b2320">8. Learning loop</text><text x="635" y="552" text-anchor="middle" font-size="12.5" fill="#2b2320">learnings.md feeds next brief</text>
+<path d="M232 155H288" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M482 155H538" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M732 155H788" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M885 202V298" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M788 345H732" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M538 345H482" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M288 345H232" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M135 392V488" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M232 535H288" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M482 535H538" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M732 535H1010V72H385V108" fill="none" stroke="#5b4f46" stroke-width="2.2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<text x="760" y="590" font-size="12" fill="#5b4f46">dashed line = learning loop back to the brief</text>
+<rect x="40" y="590" width="16" height="16" rx="3" fill="#fbe9d3" stroke="#c2561b" stroke-width="2"/><text x="62" y="603" font-size="12" fill="#2b2320">AI step</text>
+<rect x="130" y="590" width="16" height="16" rx="3" fill="#2b2320" stroke="#f0a35e" stroke-width="2"/><text x="152" y="603" font-size="12" fill="#2b2320">Human step (AI never sends)</text>
+<rect x="340" y="590" width="16" height="16" rx="3" fill="#eceae6" stroke="#8a8178" stroke-width="2"/><text x="362" y="603" font-size="12" fill="#2b2320">Data / result</text>
+</svg>

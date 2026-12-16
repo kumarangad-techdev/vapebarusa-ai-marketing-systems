@@ -1,0 +1,4 @@
+campaign,subject,send_time,open_rate,ctr,placed_order_rate,recipients
+Campaign 1,Past campaign 1,unknown,35.16,2.11,0.00,0
+Campaign 2,Past campaign 2,unknown,44.19,2.10,1.52,0
+Campaign 3,Past campaign 3,unknown,36.95,2.48,0.00,0

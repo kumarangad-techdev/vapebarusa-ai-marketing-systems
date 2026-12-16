@@ -1,0 +1,28 @@
+{
+  "campaign_id": "fruitia_price_drop_dec2026",
+  "product": {
+    "name": "Strawberry Shortcake Fruitia x Fiftybar 20K",
+    "url": "https://vapebarusa.com/products/strawberry-shortcake-fruitia-x-fiftybar-20k",
+    "old_price": 21.99,
+    "new_price": 16.99
+  },
+  "goal": "Drive orders of the Strawberry Shortcake Fruitia x Fiftybar 20K using the price drop",
+  "benchmarks": {"open_rate": 38.77, "ctr": 2.23, "placed_order_rate": 0.51},
+  "segments": {
+    "include": [
+      "Engaged 120D AND Active on site",
+      "Engaged 120D AND Potential Purchasers"
+    ],
+    "exclude": [
+      "Recent Purchasers - 7 Days",
+      "Not engaged in last 120 days (suppress, send separate win-back flow)",
+      "Subscribers in states where the product cannot ship (see restricted_states.csv - TO CONFIRM)",
+      "Anyone not verified 21+"
+    ]
+  },
+  "send_timing": "Thursday 11:00 AM recipient local time (A/B test vs Tuesday 7:00 PM in next campaign)",
+  "required_compliance": {
+    "age_notice": "Adults 21+ only.",
+    "nicotine_warning": "WARNING: This product contains nicotine. Nicotine is an addictive chemical."
+  }
+}

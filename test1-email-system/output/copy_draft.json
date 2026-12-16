@@ -1,0 +1,18 @@
+{
+  "subject_a": "Fruitia Strawberry Shortcake is now $16.99",
+  "subject_b": "Strawberry and cake notes, in a 20K device",
+  "preview_text": "Was $21.99, now $16.99 at VapeBarUSA.com. Adults 21+ only.",
+  "headline": "Strawberry Shortcake, now $16.99",
+  "subheadline": "The Fruitia x Fiftybar 20K dropped from $21.99 to $16.99. That is $5 off at VapeBarUSA.com.",
+  "body": [
+    "We picked this flavor for adults who like a dessert-style profile.",
+    "At $16.99, it is one of the easier ways to try a 20K device from our Vape Online Store."
+  ],
+  "cta_text": "Shop Strawberry Shortcake",
+  "alt_text": {
+    "hero": "VapeBarUSA logo",
+    "product": "Strawberry Shortcake Fruitia x Fiftybar 20K disposable device in front of a plain warm background"
+  },
+  "ab_test_hypothesis": "Price-led subject (A) will beat flavor-led subject (B) on open rate, because the price drop is the strongest hook. Winner chosen on click rate and placed-order rate, not opens only.",
+  "_note": "Sample draft written with the same system prompt. Re-generate with src/generate_campaign.py and edit before use."
+}

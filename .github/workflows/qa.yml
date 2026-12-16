@@ -8,3 +8,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python test1-email-system/src/qa_check.py
+      - run: python test2-product-system/src/build_import.py
+      - run: python test2-product-system/src/qa_check.py

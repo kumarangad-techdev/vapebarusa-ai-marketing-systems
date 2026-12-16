@@ -1,0 +1,62 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Nordic Pulse 15K Disposable Vape",
+    "brand": {
+      "@type": "Brand",
+      "name": "Nordic Pulse"
+    },
+    "sku": "NP15K",
+    "image": [
+      "https://vapebarusa.com/images/nordic-pulse-15k-cool-mint-front.jpg",
+      "https://vapebarusa.com/images/nordic-pulse-15k-strawberry-kiwi-front.jpg"
+    ],
+    "description": "Get the Nordic Pulse 15K at VapeBarUSA.com, your Vape Online Store. 3 flavors, 3% or 5% nicotine, up to 15,000 puffs. Adults 21+ only.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "15.99",
+      "availability": "https://schema.org/InStock",
+      "url": "https://vapebarusa.com/nordic-pulse-15k-disposable-vape/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What nicotine strengths does the Nordic Pulse 15K come in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We offer 3% and 5% nicotine. Choose your strength from the options on this page."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many flavors can I choose from?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There are three: Cool Mint, Strawberry Kiwi and Smooth Tobacco."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the Nordic Pulse 15K rechargeable?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It uses a 550 mAh battery with USB-C charging."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you ship to every state?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We ship where the law allows. Your cart will tell you if an item cannot ship to your address."
+        }
+      }
+    ]
+  }
+]

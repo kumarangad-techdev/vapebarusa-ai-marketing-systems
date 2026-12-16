@@ -8,7 +8,7 @@ Compliance checks (21+, no health claims, state restrictions) are built in, and 
 | Test | Folder | Status |
 |------|--------|--------|
 | 1. Email marketing | [`test1-email-system/`](test1-email-system/) | Built. 11 automatic QA checks + 8 manual checks |
-| 2. Product addition | [`test2-product-system/`](test2-product-system/) | In progress |
+| 2. Product addition | [`test2-product-system/`](test2-product-system/) | Built on sample data (3 of 10 completed). Real inputs pending |
 
 ## Test 1 flow
 ```mermaid

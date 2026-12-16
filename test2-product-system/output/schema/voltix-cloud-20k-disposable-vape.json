@@ -1,0 +1,62 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Voltix Cloud 20K Disposable Vape",
+    "brand": {
+      "@type": "Brand",
+      "name": "Voltix"
+    },
+    "sku": "VLX20K",
+    "image": [
+      "https://vapebarusa.com/images/voltix-cloud-20k-blue-razz-ice-front.jpg",
+      "https://vapebarusa.com/images/voltix-cloud-20k-mango-ice-front.jpg"
+    ],
+    "description": "Shop the Voltix Cloud 20K at VapeBarUSA.com, your Vape Online Store. 6 flavors, up to 20,000 puffs, USB-C. Adults 21+ only.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "17.99",
+      "availability": "https://schema.org/InStock",
+      "url": "https://vapebarusa.com/voltix-cloud-20k-disposable-vape/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many puffs does the Voltix Cloud 20K have?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The manufacturer rates it for up to 20,000 puffs. Your actual number depends on how you use it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I recharge the Voltix Cloud 20K?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It has a 650 mAh battery that charges over USB-C."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What nicotine strength does it come in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We offer the Voltix Cloud 20K in 5% nicotine."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who can buy from VapeBarUSA.com?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Adults 21+ only. We check age at checkout."
+        }
+      }
+    ]
+  }
+]

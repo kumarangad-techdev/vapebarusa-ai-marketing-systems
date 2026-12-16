@@ -1,0 +1,11 @@
+id,product_name,brand,edge_case,primary_keyword,secondary_keywords,keyword_volume,keyword_difficulty,collection,restricted_states_sample,status
+1,Voltix Cloud 20K,Voltix,many flavors (6),voltix cloud 20k,"20000 puff disposable vape|rechargeable disposable vape|voltix vape",TBD,TBD,Disposable Vapes,"",COMPLETE
+2,Nordic Pulse 15K,Nordic Pulse,two nicotine strengths (3% and 5%),nordic pulse 15k,"15000 puff vape|3% nicotine disposable|5% nicotine disposable",TBD,TBD,Disposable Vapes,"",COMPLETE
+3,Apex Mini 5K,Apex,little public data,apex mini 5k,"5000 puff disposable vape|compact disposable vape|apex vape",TBD,TBD,Disposable Vapes,"",COMPLETE
+4,Brisa Cube 12K,Brisa,state shipping restrictions,brisa cube 12k,"12000 puff vape|brisa disposable vape",TBD,TBD,Disposable Vapes,"CA|NY|UT",DRAFT
+5,Orbit Slim 9K,Orbit,many flavors and two strengths,orbit slim 9k,"slim disposable vape|9000 puff vape",TBD,TBD,Disposable Vapes,"",DRAFT
+6,Kestrel Pod 30K,Kestrel,high puff count,kestrel pod 30k,"30000 puff vape|long lasting disposable vape",TBD,TBD,High Puff Vapes,"",DRAFT
+7,Luma Stick 3K,Luma,little public data,luma stick 3k,"3000 puff disposable vape|pen style disposable vape",TBD,TBD,Disposable Vapes,"",DRAFT
+8,Harbor Max 25K,Harbor,state shipping restrictions,harbor max 25k,"25000 puff vape|harbor disposable vape",TBD,TBD,High Puff Vapes,"CA|NY",DRAFT
+9,Zephyr Duo 18K,Zephyr,dual flavor device,zephyr duo 18k,"dual flavor disposable vape|18000 puff vape",TBD,TBD,Disposable Vapes,"",DRAFT
+10,Ember Touch 7K,Ember,little public data,ember touch 7k,"7000 puff vape|ember disposable vape",TBD,TBD,Disposable Vapes,"",DRAFT

@@ -1,0 +1,61 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Apex Mini 5K Disposable Vape",
+    "brand": {
+      "@type": "Brand",
+      "name": "Apex"
+    },
+    "sku": "APX5K",
+    "image": [
+      "https://vapebarusa.com/images/apex-mini-5k-mint-front.jpg"
+    ],
+    "description": "Buy the Apex Mini 5K at VapeBarUSA.com, your Vape Online Store. Compact disposable, up to 5,000 puffs, 2 flavors. Adults 21+ only.",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "9.99",
+      "availability": "https://schema.org/InStock",
+      "url": "https://vapebarusa.com/apex-mini-5k-disposable-vape/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many puffs is the Apex Mini 5K rated for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The manufacturer rates it for up to 5,000 puffs. Actual use varies."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which flavors do you carry?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We carry Mint and Grape Ice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why are some specs missing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The manufacturer has not published them. We only list what we can confirm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who can order the Apex Mini 5K?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Adults 21+ only. We verify age at checkout."
+        }
+      }
+    ]
+  }
+]

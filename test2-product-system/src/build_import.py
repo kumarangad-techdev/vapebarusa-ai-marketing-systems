@@ -17,7 +17,7 @@ for p in products:
     imgs = p["images"] + [{"file": "", "alt": ""}] * 2
     rows.append({"Item": "Product", "Name": p["title"], "Type": "physical", "SKU": p["sku"], "Options": "",
                  "Price": p["price"], "Brand": p["brand"], "Category": ";".join(p["collections"]), "Description": p["description"],
-                 "Page Title": p["meta_title"], "Meta Description": p["meta_description"], "Product URL": f"/{p['slug']}/",
+                 "Page Title": p["meta_title"], "Meta Description": p["meta_description"], "Product URL": f"/products/{p['slug']}/",
                  "Search Keywords": ",".join([p["primary_keyword"]] + p["secondary_keywords"]),
                  "Product Image File - 1": imgs[0]["file"], "Product Image Description - 1": imgs[0]["alt"],
                  "Product Image File - 2": imgs[1]["file"], "Product Image Description - 2": imgs[1]["alt"],
@@ -30,7 +30,7 @@ for p in products:
                "sku": p["sku"], "image": [f"{BASE}/images/{i['file']}" for i in p["images"]],
                "description": re.sub(r"<[^>]+>", " ", p["meta_description"]),
                "offers": {"@type": "Offer", "priceCurrency": "USD", "price": str(p["price"]),
-                          "availability": "https://schema.org/InStock", "url": f"{BASE}/{p['slug']}/"}},
+                          "availability": "https://schema.org/InStock", "url": f"{BASE}/products/{p['slug']}"}},
               {"@context": "https://schema.org", "@type": "FAQPage",
                "mainEntity": [{"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in p["faqs"]]}]
     (ROOT / f"output/schema/{p['slug']}.json").write_text(json.dumps(schema, indent=2))

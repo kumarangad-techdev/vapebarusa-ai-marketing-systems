@@ -1,6 +1,6 @@
 # Test 1 Submission: AI Email Marketing System
 
-**Campaign:** Strawberry Shortcake Fruitia x Fiftybar 20K, price drop $21.99 to $16.99
+**Campaign:** Strawberry Shortcake Fruitia x Fifty Bar 20K, now $16.99
 **Tools:** Claude (copy, brief), Python (QA + learning scripts), Klaviyo (build, test, schedule), GitHub Actions (auto QA on every change).
 Why: Claude follows long rule lists well, Python checks are deterministic (a rule check should not depend on an LLM), Klaviyo is the store's ESP.
 
@@ -9,9 +9,9 @@ Flow diagram: [`flow_diagram.svg`](flow_diagram.svg)
 ## 1. Brief
 | Field | Value |
 |---|---|
-| Goal | Orders of the Fruitia x Fiftybar 20K using the $5 price drop |
+| Goal | Orders of the Fruitia x Fifty Bar 20K at its current $16.99 price |
 | Audience | Adults 21+, engaged in last 120 days |
-| Offer | $21.99 to $16.99 |
+| Offer | Now $16.99 (was-price not shown, see Data check) |
 | Message | One product, one price, one button |
 | Tone | Friendly "we/you", adult, plain. No slang |
 | Must include | 21+ notice, nicotine warning, VapeBarUSA.com |
@@ -21,7 +21,7 @@ Flow diagram: [`flow_diagram.svg`](flow_diagram.svg)
 ## 2. Copy
 - **Subject A (price-led):** Fruitia Strawberry Shortcake is now $16.99
 - **Subject B (flavor-led):** Strawberry and cake notes, in a 20K device
-- **Preview:** Was $21.99, now $16.99 at VapeBarUSA.com. Adults 21+ only.
+- **Preview:** Now $16.99 at VapeBarUSA.com. Adults 21+ only.
 - **Hypothesis:** A wins on opens. Pick the winner on click rate and orders.
 - Body copy and CTA: see `output/copy_draft.json` and `email/email_template.html`.
 
@@ -60,7 +60,7 @@ Automatic (`src/qa_check.py`, also runs on GitHub push):
 Manual (person signs off, in Klaviyo):
 - [ ] Mobile and desktop preview (iPhone, Gmail app, Outlook)
 - [ ] Dark mode preview
-- [ ] Click every link; product page is live and price is $16.99
+- [ ] Click every link; product page is live and price is $16.99 (run `python src/qa_check.py --online --strict`)
 - [ ] Test send to 3 inboxes, check spam folder
 - [ ] Restricted-state suppression confirmed
 - [ ] Segment size looks right
@@ -91,5 +91,11 @@ AI cost: about 2k tokens in and 0.6k out per run, a few cents. The script prints
 | Keyword check misses a health claim in new wording | Human review at both gates; list grows from every review |
 | Small data leads to wrong learnings | Warning in learn.py; one variable per test |
 
+## Data check against the live store
+- **Link:** the assignment URL used `fiftybar` and returns a 404. The live page is `/products/strawberry-shortcake-fruitia-x-fifty-bar-20k` (found via the Fruitia Vape collection). QA now has an `--online` link check so this is caught automatically.
+- **Price:** product page shows Now $16.99, which matches the brief. It shows Was $24.99, while the brief says $21.99. To avoid a mismatch between email and page, the email shows only $16.99. Question sent to the client.
+- **Warning text:** the store footer uses "WARNING: This product contains nicotine. Nicotine is an addictive chemical.", the same wording used here.
+- **Product name:** the store writes "Fruitia X Fifty Bar 20K"; the email uses "Fruitia x Fifty Bar 20K".
+
 ## Assumptions
-Nicotine warning text is standard wording and must be confirmed. Restricted states unknown. Send time not data-backed. No per-campaign mapping for past results.
+Nicotine warning matches the store footer. Was-price to show is pending client answer. Restricted states unknown. Send time not data-backed. No per-campaign mapping for past results.

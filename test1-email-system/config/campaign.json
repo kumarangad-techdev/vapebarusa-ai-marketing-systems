@@ -1,13 +1,21 @@
 {
   "campaign_id": "fruitia_price_drop_dec2026",
   "product": {
-    "name": "Strawberry Shortcake Fruitia x Fiftybar 20K",
-    "url": "https://vapebarusa.com/products/strawberry-shortcake-fruitia-x-fiftybar-20k",
-    "old_price": 21.99,
-    "new_price": 16.99
+    "name": "Strawberry Shortcake Fruitia x Fifty Bar 20K",
+    "url": "https://vapebarusa.com/products/strawberry-shortcake-fruitia-x-fifty-bar-20k",
+    "sku": "PDT-2416",
+    "new_price": 16.99,
+    "show_was_price": false,
+    "brief_old_price": 21.99,
+    "store_was_price": 24.99,
+    "price_note": "Brief says drop from $21.99; product page shows Was $24.99, Now $16.99. Email shows only the current price until the client confirms which was-price to use."
   },
-  "goal": "Drive orders of the Strawberry Shortcake Fruitia x Fiftybar 20K using the price drop",
-  "benchmarks": {"open_rate": 38.77, "ctr": 2.23, "placed_order_rate": 0.51},
+  "goal": "Drive orders of the Strawberry Shortcake Fruitia x Fifty Bar 20K at its current price of $16.99",
+  "benchmarks": {
+    "open_rate": 38.77,
+    "ctr": 2.23,
+    "placed_order_rate": 0.51
+  },
   "segments": {
     "include": [
       "Engaged 120D AND Active on site",

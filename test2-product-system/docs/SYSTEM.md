@@ -45,6 +45,9 @@ flowchart LR
 ## Product #11 estimate (about 40 minutes)
 Spec extraction and manufacturer check 10 min · keywords 5 min · content generation and edit 10 min · images and alt text 5 min · QA, Quetext and approval 10 min.
 
+## Store patterns checked on vapebarusa.com
+Product URLs are `/products/<slug>`; collections are `/collections/<name>` (for example `disposable-vape`, `rechargeable-disposable-vape`, `20000-puff-disposable-vapes`, `vapes-under-10`, `fruitia-vape`, `fifty-bar`). Internal links and the CSV Product URL follow these patterns.
+
 ## Assumptions and limits
 - BigCommerce column names are my best guess; change `COLUMNS` in `build_import.py` to match the client's export.
 - Specs, prices and restricted states are sample values, not real. Verify against the manufacturer.

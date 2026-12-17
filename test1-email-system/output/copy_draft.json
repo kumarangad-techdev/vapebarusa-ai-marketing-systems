@@ -1,18 +1,17 @@
 {
-  "subject_a": "Fruitia Strawberry Shortcake is now $16.99",
-  "subject_b": "Strawberry and cake notes, in a 20K device",
-  "preview_text": "Now $16.99 at VapeBarUSA.com. Adults 21+ only.",
-  "headline": "Strawberry Shortcake, now $16.99",
-  "subheadline": "The Fruitia x Fifty Bar 20K is now $16.99 at VapeBarUSA.com.",
+  "subject_a": "Price Drop: Fruitia x Fifty Bar 20K Now $16.99",
+  "subject_b": "Strawberry Shortcake Fruitia x Fifty Bar 20K",
+  "preview_text": "Available now at VapeBarUSA.com while supplies last.",
+  "headline": "Strawberry Shortcake Fruitia x Fifty Bar 20K",
+  "subheadline": "Now available for $16.99",
   "body": [
-    "We picked this flavor for adults who like a dessert-style profile.",
-    "At $16.99, it is one of the easier ways to try a 20K device from our Vape Online Store."
+    "We are excited to share that the Strawberry Shortcake Fruitia x Fifty Bar 20K is now $16.99 at VapeBarUSA.com. If you have been waiting to try this flavor, now is a great time to place your order.",
+    "Adults 21+ only. WARNING: This product contains nicotine. Nicotine is an addictive chemical."
   ],
-  "cta_text": "Shop Strawberry Shortcake",
+  "cta_text": "Shop Now for $16.99",
   "alt_text": {
-    "hero": "VapeBarUSA logo",
-    "product": "Strawberry Shortcake Fruitia x Fifty Bar 20K disposable device in front of a plain warm background"
+    "hero": "Strawberry Shortcake Fruitia x Fifty Bar 20K",
+    "product": "Strawberry Shortcake Fruitia x Fifty Bar 20K device"
   },
-  "ab_test_hypothesis": "Price-led subject (A) will beat flavor-led subject (B) on open rate. Winner is chosen on click rate and placed-order rate, not opens only.",
-  "_note": "Sample draft written with the same system prompt. Re-generate with src/generate_campaign.py and edit before use."
+  "ab_test_hypothesis": "Testing a price-led subject line (Subject A) against a flavor-led subject line (Subject B) to see whether our engaged audience responds better to the $16.99 price point or the Strawberry Shortcake flavor."
 }

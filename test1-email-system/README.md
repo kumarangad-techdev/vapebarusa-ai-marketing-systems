@@ -9,9 +9,14 @@ Idea -> Brief (prompt) -> Copy (AI, JSON) -> **Human approval #1** -> HTML desig
 
 ## Run
     pip install -r test1-email-system/requirements.txt
-    export ANTHROPIC_API_KEY=your_key
     python test1-email-system/src/generate_campaign.py   # draft copy + approval gate
     python test1-email-system/src/qa_check.py            # compliance and technical QA
+
+Set `GOOGLE_API_KEY` in your environment before running the campaign generator:
+
+- Windows PowerShell: `$env:GOOGLE_API_KEY="your_key"`
+- macOS/Linux: `export GOOGLE_API_KEY=your_key`
+- Or create `test1-email-system/.env` with `GOOGLE_API_KEY=your_key` (this file is git-ignored).
 
 ## Assumptions (to confirm with ZadaZada)
 - Nicotine warning text uses the standard FDA wording. Confirm exact wording.
